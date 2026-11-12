@@ -1,7 +1,7 @@
 # NeuroLex RAG — Questions de validation
 
 **Thématique :** Santé mentale et bien-être psychologique des sportifs  
-**Étape :** 1 Cadrage et corpus  
+**Étape 1**: Cadrage et corpus  
 **Objectif :** À la fin du projet, poser ces questions au RAG, comparer ses réponses aux réponses attendues et vérifier qu'il cite les documents adéquats.
 
 ## Question 1: Qu'est-ce que la santé mentale ?
