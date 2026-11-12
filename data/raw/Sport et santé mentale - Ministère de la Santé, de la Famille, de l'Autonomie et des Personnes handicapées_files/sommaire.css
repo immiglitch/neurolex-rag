@@ -1,0 +1,11 @@
+/**
+ * Styles du plugin "sommaire automatique"
+ * Surcharge pour annuler tous les styles par défaut.
+ */
+.sommaire-back {
+    content: url(images/sommaire.png) !important;
+    display: block;
+    float: right;
+    height: 18px;
+    width: 16px;
+}

@@ -1,0 +1,5 @@
+/* les surcharges du squelettes-dist 3.3 pour avoir l'affichage des documents idem la 3.2 */
+
+.spip_documents {
+	max-width: 100%;
+}
