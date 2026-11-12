@@ -24,15 +24,15 @@
 
 **Source :** `t-l-charger-le-guide-sant-mentale-et-activit-physique-46870.pdf`, page 7.
 
-## Question 5: Quelles substances associées au bien-être sont évoquées lors de la pratique sportive ?
-**Réponse attendue :** Les documents mentionnent notamment les endorphines, la dopamine et la sérotonine. Il est donc plus précis de parler de plusieurs substances liées au bien-être que d'une seule « hormone du bonheur ».
+## Question 5: Pourquoi une blessure grave peut-elle affecter la santé mentale d'un sportif, et pourquoi la récupération ne doit-elle pas être seulement physique ?
+**Réponse attendue :** Une blessure importante interrompt l'entraînement et les compétitions, modifie les habitudes et peut fragiliser le sentiment de maîtrise ou l'identité sportive. La réaction psychologique varie d'un athlète à l'autre. La récupération doit donc aussi prendre en compte les émotions, le soutien social et les éventuelles difficultés de santé mentale. Une souffrance persistante, des perturbations importantes du sommeil ou une anxiété marquée justifient un avis professionnel.
 
-**Source :** `5 bienfaits du sport pour la santé mentale.html`, passage sur l'humeur et les neurotransmetteurs.
+**Source :** `04_blessure_recuperation_sante_mentale_cio.docx`, sections « Pourquoi une blessure peut-elle affecter le moral ? », « Une récupération globale » et « Signes et orientation ».
 
-## Question 6: Quelle idée Roger Federer exprime-t-il à propos de l'échec et de la force mentale ?
-**Réponse attendue :** Selon l'article conservé dans le corpus, Federer souligne que même les meilleurs joueurs perdent des points : la force mentale consiste à accepter les échecs et à continuer à progresser. Une courte formule rapportée par cet article est : « Vous avancez sans relâche. » Cette citation est **rapportée par une source secondaire** ; il faudrait consulter le discours original pour la certifier mot à mot.
+## Question 6: Que recommande la NCAA pour repérer la détresse psychologique chez les étudiants sportifs, et qu'est-ce qu'un dépistage ne permet pas de faire ?
+**Réponse attendue :** La NCAA recommande un dépistage de la détresse psychologique au moins une fois par an, avec un outil validé et en lien avec des professionnels de santé habilités. Un dépistage ne correspond pas à un diagnostic : l'évaluation et le traitement relèvent de professionnels autorisés à exercer. Ces recommandations concernent le cadre universitaire sportif américain.
 
-**Source :** `Santé mentale et performance _ ce que le sport de haut niveau a à nous apprendre.html`, section « La résilience, clé du succès : l'exemple de Roger Federer ».
+**Source :** `03_prevention_sante_mentale_etudiants_sportifs_ncaa.docx`, sections « Repérage des difficultés » et « Que faire lorsqu'un sportif a besoin d'aide ? ».
 
 ## Question 7: Pourquoi compare-t-on parfois la santé mentale à un muscle ?
 **Réponse attendue :** C'est une métaphore : tout comme les capacités physiques peuvent se travailler, certaines compétences psychologiques (gestion de la pression, résilience, attention) peuvent être développées grâce à une préparation mentale et à des pratiques régulières. La santé mentale ne se réduit toutefois pas à la volonté individuelle.
