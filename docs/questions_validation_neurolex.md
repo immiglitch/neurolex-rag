@@ -53,3 +53,14 @@
 **Réponse attendue :** Les activités aérobiques, comme la course à pied, la marche rapide, le cyclisme et la natation, sont mises en avant. Le document précise également que les exercices de résistance (par exemple la musculation) ont des effets positifs.
 
 **Source :** `le-sport-et-son-impact-sur-notre-sant-mentale.pdf`, page 3. [Document source](https://fonction-publique.public.lu/dam-assets/fr/documentation/qualit%C3%A9-de-vie-au-travail/le-sport-et-son-impact-sur-notre-sant-mentale.pdf).
+
+
+## Question 11 : Quelle est la capitale de l'Australie ?
+**Réponse attendue :** Je ne dispose pas de cette information dans les documents du corpus.
+
+**Source :** Aucune — question hors sujet.
+
+## Question 12 : Qui a remporté la Coupe du monde de football en 2018 ?
+**Réponse attendue :** Je ne dispose pas de cette information dans les documents du corpus.
+
+**Source :** Aucune — question hors sujet.
