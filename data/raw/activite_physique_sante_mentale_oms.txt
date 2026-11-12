@@ -1,0 +1,21 @@
+TITRE : Activité physique et santé mentale
+SOURCE : Organisation mondiale de la Santé (OMS)
+ARTICLE : Activité physique
+URL : https://www.who.int/fr/news-room/fact-sheets/detail/physical-activity
+DATE DE PUBLICATION : 4 novembre 2026
+DATE DE CONSULTATION : 12 novembre 2026
+TYPE : Synthèse reformulée d'une page web institutionnelle (ce fichier ne reproduit pas la page originale)
+LICENCE : Droits de réutilisation de la page originale à vérifier avant redistribution de son texte intégral.
+
+SYNTHÈSE
+L'activité physique régulière est bénéfique pour la santé physique et la santé mentale. Chez les adultes, elle aide à réduire les symptômes de dépression et d'anxiété et peut améliorer le bien-être général et la santé du cerveau.
+
+L'activité physique ne se limite pas au sport de compétition : elle comprend notamment les déplacements actifs, les loisirs et certaines activités du quotidien. L'essentiel est de bouger régulièrement selon ses capacités.
+
+L'OMS attire aussi l'attention sur le manque d'activité physique : environ 31 % des adultes et 86 % des adolescents dans le monde ne pratiquent pas une activité physique au niveau recommandé.
+
+POUR LE PROJET NEUROLEX RAG
+Thèmes : activité physique ; santé mentale ; anxiété ; dépression ; bien-être.
+Questions possibles : Quels bienfaits psychologiques l'OMS attribue-t-elle à l'activité physique ? L'activité physique se limite-t-elle au sport organisé ?
+
+NOTE : Cette synthèse est rédigée pour un exercice pédagogique à partir de la source indiquée. Pour tester une extraction HTML authentique à l'étape 2, conserver également la page HTML originale avec son URL.

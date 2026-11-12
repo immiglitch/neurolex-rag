@@ -1,0 +1,23 @@
+TITRE : Santé mentale des athlètes de haut niveau
+SOURCE : Comité International Olympique (CIO)
+ARTICLE : Une nouvelle Déclaration de consensus du CIO appelle à une action à l'échelle de l'écosystème sportif et à un suivi régulier de la santé mentale des athlètes
+URL : https://www.olympics.com/cio/news/une-nouvelle-declaration-de-consensus-du-cio-appelle-a-une-action-a-l-echelle-de-l-ecosysteme-sportif-et-a-un-suivi-regulier-de-la-sante-mentale-des-athletes
+DATE DE PUBLICATION : 2026
+DATE DE CONSULTATION : 12 novembre 2026
+TYPE : Synthèse reformulée d'une page web institutionnelle (ce fichier ne reproduit pas la page originale)
+LICENCE : Droits de réutilisation de la page originale à vérifier avant redistribution de son texte intégral.
+
+SYNTHÈSE
+La santé mentale est une dimension essentielle de la santé et du bien-être des sportifs de haut niveau. Elle ne dépend pas seulement de l'athlète : les entraîneurs, les équipes médicales, les dirigeants et les organisations sportives ont également un rôle à jouer.
+
+Une déclaration de consensus du CIO publiée en 2026, issue du travail de 31 experts internationaux, recommande une action coordonnée pour mieux prévenir et repérer les difficultés psychologiques des athlètes.
+
+Parmi les facteurs susceptibles d'influencer leur santé mentale figurent la pression liée aux performances, les blessures, les changements de carrière, l'environnement d'entraînement, les réseaux sociaux et la culture des organisations sportives.
+
+Le CIO insiste sur l'intérêt du suivi régulier, de la réduction de la stigmatisation, d'une culture qui facilite la demande d'aide et d'un accompagnement adapté. Les sportifs jeunes, les para-athlètes et les personnes qui traversent une transition sportive peuvent avoir des besoins particuliers.
+
+POUR LE PROJET NEUROLEX RAG
+Thèmes : santé mentale des athlètes ; pression de compétition ; prévention ; blessures ; accompagnement.
+Questions possibles : Quels facteurs peuvent fragiliser la santé mentale d'un athlète ? Pourquoi la santé mentale des sportifs est-elle une responsabilité collective ?
+
+NOTE : Cette synthèse est rédigée pour un exercice pédagogique à partir de la source indiquée. Pour tester une extraction HTML authentique à l'étape 2, conserver également la page HTML originale avec son URL.
