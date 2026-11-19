@@ -1,0 +1,23 @@
+# Environnement virtuel
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Fichiers macOS
+.DS_Store
+__MACOSX/
+
+# Archives
+src.zip
+
+# Données générées
+data/processed/
+data/chunks/
+data/embeddings/*.npz
+data/chroma/
+
+# Variables sensibles
+.env
