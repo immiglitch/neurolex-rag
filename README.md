@@ -391,7 +391,6 @@ Améliorations envisageables :
 - Optimiser les performances du modèle local.
 - Améliorer la présentation des références documentaires.
 
-## 13. Conclusion
 
 NeuroLex RAG met en application les principales étapes d'un système de recherche documentaire augmenté par génération :
 
