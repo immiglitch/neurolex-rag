@@ -21,3 +21,6 @@ data/chroma/
 
 # Variables sensibles
 .env
+# Fichiers temporaires
+*.log
+data/evaluation_recette.csv

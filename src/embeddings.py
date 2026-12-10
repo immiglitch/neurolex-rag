@@ -1,7 +1,7 @@
 """Étape 3b : embeddings locaux, comparaison des tailles de passages, recherche test.
 
-  python -m src.embeddings compare                      # tailles x modèles -> tableau
-  python -m src.embeddings build --size 500             # vecteurs + passages sauvegardés
+  python -m src.embeddings compare # tailles x modèles -> tableau
+  python -m src.embeddings build --size 500 # vecteurs + passages sauvegardés
   python -m src.embeddings search "ma question" --size 500
 """
 import argparse

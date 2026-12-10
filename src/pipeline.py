@@ -14,7 +14,6 @@ from .cleaning import clean_text, has_mojibake, strip_repeated_lines
 from .parsers import PARSERS
 
 MIN_CHARS_WARN = 500
-# Dossiers créés par « Enregistrer la page sous » (images, scripts, pubs…) : ignorés
 RESOURCE_DIR_SUFFIXES = ("_files", "_fichiers")
 
 
